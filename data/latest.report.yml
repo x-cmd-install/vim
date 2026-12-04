@@ -2,29 +2,29 @@ about:
   description: "The official Vim repository"
   license: Vim
   homepage: https://www.vim.org
-  head: c549bd9
+  head: 76a14c7
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-03T00:09:22Z
+  collectedAt: 2026-12-04T02:17:59Z
 timeline:
   created: 2015-08-18
-  lastCommit: 2026-12-02
+  lastCommit: 2026-12-03
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
 popularity:
-  star: 41397
-  watcher: 696
-  fork: 6242
+  star: 41402
+  watcher: 700
+  fork: 6247
   release: 0
-  contributor: 837
-  pullRequest: 11791
+  contributor: 839
+  pullRequest: 11801
   issue: 9993
 language:
-  Vim Script: 22410600
-  C: 16077580
+  Vim Script: 22397265
+  C: 16071668
   Roff: 706181
   Makefile: 501933
   C++: 255985
@@ -71,76 +71,76 @@ language:
   Dockerfile: 414
   Haskell: 84
   CSS: 81
-totalBytes: 41271825
+totalBytes: 41252578
 recent:
   last30d:
-    since: 2026-11-03
+    since: 2026-11-04
     release: 0
     mergedPR: 0
-    openPR: 106
-    closedIssue: 52
-    openIssue: 48
-    commit: 189
+    openPR: 97
+    closedIssue: 56
+    openIssue: 45
+    commit: 207
   last60d:
-    since: 2026-10-04
+    since: 2026-10-05
     release: 0
     mergedPR: 0
-    openPR: 113
+    openPR: 104
     closedIssue: 139
-    openIssue: 61
-    commit: 342
+    openIssue: 58
+    commit: 360
   last90d:
-    since: 2026-09-04
+    since: 2026-09-05
     release: 0
     mergedPR: 0
-    openPR: 116
-    closedIssue: 162
-    openIssue: 74
-    commit: 543
+    openPR: 107
+    closedIssue: 165
+    openIssue: 71
+    commit: 561
   last180d:
-    since: 2026-06-06
+    since: 2026-06-07
     release: 0
     mergedPR: 0
-    openPR: 131
-    closedIssue: 327
-    openIssue: 99
-    commit: 1311
+    openPR: 122
+    closedIssue: 328
+    openIssue: 95
+    commit: 1329
   last360d:
-    since: 2025-12-08
+    since: 2025-12-09
     release: 0
     mergedPR: 0
-    openPR: 141
-    closedIssue: 632
-    openIssue: 186
-    commit: 2631
+    openPR: 132
+    closedIssue: 634
+    openIssue: 181
+    commit: 2649
   last720d:
-    since: 2024-12-13
+    since: 2024-12-14
     release: 0
     mergedPR: 2
-    openPR: 155
-    closedIssue: 1270
-    openIssue: 337
-    commit: 4401
+    openPR: 145
+    closedIssue: 1276
+    openIssue: 331
+    commit: 4414
 total:
   release: 0
   mergedPR: 440
-  openPR: 162
-  closedIssue: 8378
-  openIssue: 1615
-  commit: 24981
+  openPR: 153
+  closedIssue: 8385
+  openIssue: 1608
+  commit: 24999
 ---
 path: /home/runner/.x-repo/github.com/vim/vim
-collectedAt: 2026-12-03T00:10:22Z
+collectedAt: 2026-12-04T02:18:59Z
 loc:
   VimScript:
-    code: 599187
-    comments: 25875
-    blanks: 30871
+    code: 598863
+    comments: 25832
+    blanks: 30824
     files: 2602
   C:
-    code: 447004
-    comments: 78930
-    blanks: 49329
+    code: 446882
+    comments: 78904
+    blanks: 49311
     files: 220
   CHeader:
     code: 33741
@@ -158,7 +158,7 @@ loc:
     blanks: 1199
     files: 7
   Prolog:
-    code: 6183
+    code: 6182
     comments: 21
     blanks: 25
     files: 161
@@ -339,14 +339,14 @@ loc:
     files: 14
   Text:
     code: 0
-    comments: 250824
+    comments: 250802
     blanks: 53255
-    files: 256
+    files: 257
 total:
-  code: 1125884
-  comments: 371918
-  blanks: 146687
-  files: 3635
+  code: 1125437
+  comments: 371827
+  blanks: 146622
+  files: 3636
 ---
 date: "2026-11-23"
 repo:
