@@ -42,22 +42,41 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,402 · **Forks**: 6,247 · **Open issues**: 9,993 · **Contributors**: 839
+- **Stars**: 41,407 · **Forks**: 6,249 · **Open issues**: 9,995 · **Contributors**: 839
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 153 · **Closed issues**: 8385 · **Open issues**: 1608 · **Commits**: 24999
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 167 · **Closed issues**: 8386 · **Open issues**: 1609 · **Commits**: 24999
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 97 | 56 | 45 | 207 |
-| last60d | 2026-10-05 | 0 | 0 | 104 | 139 | 58 | 360 |
-| 90d | 2026-09-05 | 0 | 0 | 107 | 165 | 71 | 561 |
-| last180d | 2026-06-07 | 0 | 0 | 122 | 328 | 95 | 1329 |
-| 360d | 2025-12-09 | 0 | 0 | 132 | 634 | 181 | 2649 |
-| last720d | 2024-12-14 | 0 | 2 | 145 | 1276 | 331 | 4414 |
+| 30d | 2026-11-05 | 0 | 0 | 111 | 54 | 47 | 207 |
+| last60d | 2026-10-06 | 0 | 0 | 118 | 139 | 58 | 360 |
+| 90d | 2026-09-06 | 0 | 0 | 121 | 164 | 72 | 561 |
+| last180d | 2026-06-08 | 0 | 0 | 136 | 329 | 96 | 1329 |
+| 360d | 2025-12-10 | 0 | 0 | 146 | 633 | 182 | 2649 |
+| last720d | 2024-12-15 | 0 | 2 | 159 | 1273 | 332 | 4409 |
+
+## Distribution status
+
+Reported by **2173** distros on [repology.org](https://repology.org/project/vim). **10** are ✅ on the latest upstream release, **416** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `9.2.0858` | 🪦 legacy |
+| Debian 14 | `9.2.0858` | ⚠️ outdated |
+| Debian 13 | `9.1.1230` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `9.1.2141` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `9.1.0016` | ⚠️ outdated |
+| Arch | `9.2.1453` | ⚠️ outdated |
+| Homebrew | `9.2.1470` | ✅ latest |
+| Fedora rawhide | `9.2.1302` | ⚠️ outdated |
+| Nix unstable | `9.2.1252` | ⚠️ outdated |
+| Void | `9.2.1031` | ⚠️ outdated |
+| Alpine edge | `9.2.1352` | ⚠️ outdated |
+| openSUSE Tumbleweed | `9.2.1202` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -68,4 +87,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:19:20Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T09:20:05Z._
