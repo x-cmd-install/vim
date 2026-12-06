@@ -42,26 +42,26 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,407 · **Forks**: 6,249 · **Open issues**: 9,995 · **Contributors**: 839
+- **Stars**: 41,413 · **Forks**: 6,249 · **Open issues**: 10,000 · **Contributors**: 839
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 167 · **Closed issues**: 8386 · **Open issues**: 1609 · **Commits**: 24999
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 176 · **Closed issues**: 8386 · **Open issues**: 1614 · **Commits**: 24999
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 111 | 54 | 47 | 207 |
-| last60d | 2026-10-06 | 0 | 0 | 118 | 139 | 58 | 360 |
-| 90d | 2026-09-06 | 0 | 0 | 121 | 164 | 72 | 561 |
-| last180d | 2026-06-08 | 0 | 0 | 136 | 329 | 96 | 1329 |
-| 360d | 2025-12-10 | 0 | 0 | 146 | 633 | 182 | 2649 |
-| last720d | 2024-12-15 | 0 | 2 | 159 | 1273 | 332 | 4409 |
+| 30d | 2026-11-06 | 0 | 0 | 120 | 51 | 52 | 161 |
+| last60d | 2026-10-07 | 0 | 0 | 127 | 138 | 62 | 337 |
+| 90d | 2026-09-07 | 0 | 0 | 130 | 164 | 75 | 464 |
+| last180d | 2026-06-09 | 0 | 0 | 145 | 327 | 100 | 1263 |
+| 360d | 2025-12-11 | 0 | 0 | 155 | 632 | 187 | 2604 |
+| last720d | 2024-12-16 | 0 | 2 | 168 | 1272 | 337 | 4401 |
 
 ## Distribution status
 
-Reported by **2173** distros on [repology.org](https://repology.org/project/vim). **10** are ✅ on the latest upstream release, **416** are ⚠️ on an older version.
+Reported by **2180** distros on [repology.org](https://repology.org/project/vim). **10** are ✅ on the latest upstream release, **423** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -87,4 +87,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T09:20:05Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:46:13Z._
