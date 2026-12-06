@@ -1,350 +1,24 @@
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2831
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2591
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2650
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: aix_osp
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 7.3.661
-  origversion: 7.3.661-1
+  version: 7.4.160
+  origversion: 2:7.4.160-2.amzn2
   status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim
+  categories:
+    - Applications/Editors
   vulnerable: true
-- repo: aix_osp
+- repo: aerynos
   srcname: vim
   visiblename: vim
-  version: 7.3.762
-  origversion: 7.3.762-1
-  status: legacy
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2653
+  version: 9.2.1434
   origversion: null
-  status: legacy
+  status: outdated
+  summary: Vi IMproved, an advanced text editor
   licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.831
-  origversion: 7.3.831-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.4.052
-  origversion: 7.4.052-1
-  status: legacy
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2753
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2756
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2758
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2760
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2767
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2771
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2772
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2779
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2783
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2786
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2799
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.3
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2800
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2803
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2808
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2811
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2814
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2817
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2818
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2820
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2822
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.4.355
-  origversion: 7.4.355-1
-  status: legacy
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2825
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
+    - Vim
 - repo: aixtoolbox
   srcname: vim
   visiblename: vim
@@ -356,29 +30,6 @@
     - Vim
   categories:
     - Applications/Editors
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.600
-  origversion: 7.3.600-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.138
-  origversion: 7.3.138-1
-  status: legacy
-  vulnerable: true
-- repo: aerynos
-  srcname: vim
-  visiblename: vim
-  version: 9.2.1434
-  origversion: null
-  status: outdated
-  summary: Vi IMproved, an advanced text editor
-  licenses:
-    - Vim
 - repo: alpine_3_23
   subrepo: main
   srcname: vim
@@ -473,19 +124,6 @@
 - repo: alpine_3_24
   subrepo: community
   srcname: vim
-  binname: gvim
-  visiblename: gvim
-  version: 9.2.1352
-  origversion: 9.2.1352-r0
-  status: outdated
-  summary: Improved vi-style text editor (GTK3 GUI)
-  maintainers:
-    - miyopan@e.email
-  licenses:
-    - Vim
-- repo: alpine_3_24
-  subrepo: community
-  srcname: vim
   binname: vim
   visiblename: vim
   version: 9.2.1352
@@ -557,6 +195,110 @@
   origversion: 9.2.1352-r0
   status: outdated
   summary: Tool to make (or reverse) a hex dump
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_24
+  subrepo: community
+  srcname: vim
+  binname: gvim
+  visiblename: gvim
+  version: 9.2.1352
+  origversion: 9.2.1352-r0
+  status: outdated
+  summary: Improved vi-style text editor (GTK3 GUI)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: vim-common
+  visiblename: vim-common
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor (common files)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: vim-doc
+  visiblename: vim-doc
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor (documentation)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: vim-tutor
+  visiblename: vim-tutor
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor (interactive tutorial)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: vimdiff
+  visiblename: vimdiff
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor (diff view mode)
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: xxd
+  visiblename: xxd
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Tool to make (or reverse) a hex dump
+  maintainers:
+    - miyopan@e.email
+  licenses:
+    - Vim
+- repo: alpine_3_25
+  subrepo: community
+  srcname: vim
+  binname: gvim
+  visiblename: gvim
+  version: 9.2.1352
+  origversion: 9.2.1352-r1
+  status: outdated
+  summary: Improved vi-style text editor (GTK3 GUI)
   maintainers:
     - miyopan@e.email
   licenses:
@@ -733,6 +475,17 @@
 - repo: arch
   subrepo: extra
   srcname: vim
+  binname: vim-runtime
+  visiblename: vim-runtime
+  version: 9.2.1453
+  origversion: 9.2.1453-1
+  status: outdated
+  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
+  licenses:
+    - custom:vim
+- repo: arch
+  subrepo: extra
+  srcname: vim
   binname: vim
   visiblename: vim
   version: 9.2.1453
@@ -750,17 +503,6 @@
   origversion: 9.2.1453-1
   status: outdated
   summary: Vi Improved, a highly configurable, improved version of the vi text editor (with advanced features, such as a GUI)
-  licenses:
-    - custom:vim
-- repo: arch
-  subrepo: extra
-  srcname: vim
-  binname: vim-runtime
-  visiblename: vim-runtime
-  version: 9.2.1453
-  origversion: 9.2.1453-1
-  status: outdated
-  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
   licenses:
     - custom:vim
 - repo: aur
@@ -870,6 +612,15 @@
   summary: Vi Improved, a highly configurable, improved version of the vi text editor
   licenses:
     - custom:vim
+- repo: chromebrew
+  srcname: vim
+  visiblename: vim
+  version: 9.2.1225
+  origversion: null
+  status: outdated
+  summary: Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient.
+  licenses:
+    - GPL-2
 - repo: artix
   subrepo: world
   srcname: vim
@@ -965,15 +716,6 @@
   licenses:
     - GPL-2
 - repo: chromebrew
-  srcname: vim
-  visiblename: vim
-  version: 9.2.1225
-  origversion: null
-  status: outdated
-  summary: Vim is a highly configurable text editor built to make creating and changing any kind of text very efficient.
-  licenses:
-    - GPL-2
-- repo: chromebrew
   srcname: vim_runtime
   visiblename: vim_runtime
   version: 9.2.1225
@@ -1011,6 +753,22 @@
   summary: GTK version of the vim editor
   maintainers:
     - jue@crux.nu
+- repo: gentoo
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.2.1275
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
 - repo: debian_14
   subrepo: forky/main
   srcname: vim
@@ -1160,6 +918,18 @@
     - fallback-mnt-exherbo@repology
   categories:
     - app-editors
+- repo: freebsd
+  srcname: editors/vim
+  binname: vim-gtk2
+  visiblename: editors/vim
+  version: 9.2.1302
+  origversion: 9.2.1302_1
+  status: outdated
+  summary: Improved version of the vi editor (gtk2 flavor)
+  maintainers:
+    - adamw@freebsd.org
+  categories:
+    - editors
 - repo: fedora_43
   subrepo: updates
   srcname: vim
@@ -1291,18 +1061,6 @@
     - editors
 - repo: freebsd
   srcname: editors/vim
-  binname: vim-gtk2
-  visiblename: editors/vim
-  version: 9.2.1302
-  origversion: 9.2.1302_1
-  status: outdated
-  summary: Improved version of the vi editor (gtk2 flavor)
-  maintainers:
-    - adamw@freebsd.org
-  categories:
-    - editors
-- repo: freebsd
-  srcname: editors/vim
   binname: vim-gtk3
   visiblename: editors/vim
   version: 9.2.1302
@@ -1411,13 +1169,6 @@
     - vim
   categories:
     - app-editors
-- repo: homebrew
-  srcname: vim
-  visiblename: vim
-  version: 9.2.1470
-  origversion: null
-  status: newest
-  summary: Vi 'workalike' with many additional features
 - repo: gentoo
   srcname: app-editors/vim-core
   visiblename: app-editors/vim-core
@@ -1546,29 +1297,6 @@
     - vim
   categories:
     - app-editors
-- repo: gentoo
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.2.1275
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: homebrew
-  srcname: vim
-  visiblename: vim
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Vi 'workalike' with many additional features
 - repo: gentoo
   srcname: app-editors/vim-core
   visiblename: app-editors/vim-core
@@ -1720,134 +1448,6 @@
   origversion: null
   status: legacy
   summary: vim and gvim shared files
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.2.1342
-  origversion: null
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.2.1342
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.2.1421
-  origversion: null
-  status: outdated
-  summary: vim and gvim shared files
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.2.1421
-  origversion: null
-  status: outdated
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.2.1421
-  origversion: null
-  status: outdated
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.2.1321
-  origversion: null
-  status: legacy
-  summary: vim and gvim shared files
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.2.1321
-  origversion: null
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - arthurzam@gentoo.org
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-- repo: gentoo
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.2.1321
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
   maintainers:
     - arthurzam@gentoo.org
     - xxc3ncoredxx@gmail.com
@@ -1880,6 +1480,86 @@
     - jamessan@debian.org
   categories:
     - editors
+- repo: gentoo
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.2.1342
+  origversion: null
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.2.1342
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.2.1421
+  origversion: null
+  status: outdated
+  summary: vim and gvim shared files
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.2.1421
+  origversion: null
+  status: outdated
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.2.1421
+  origversion: null
+  status: outdated
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
 - repo: kaos
   subrepo: main
   srcname: vim
@@ -1902,6 +1582,68 @@
   status: rolling
   maintainers:
     - dylan.araps@gmail.com
+- repo: gentoo
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.2.1321
+  origversion: null
+  status: legacy
+  summary: vim and gvim shared files
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.2.1321
+  origversion: null
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: gentoo
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.2.1321
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - arthurzam@gentoo.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+- repo: homebrew
+  srcname: vim
+  visiblename: vim
+  version: 9.2.1470
+  origversion: null
+  status: newest
+  summary: Vi 'workalike' with many additional features
+- repo: homebrew
+  srcname: vim
+  visiblename: vim
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Vi 'workalike' with many additional features
 - repo: liguros_stable
   srcname: app-editors/vim
   visiblename: app-editors/vim
@@ -1947,19 +1689,6 @@
     - vim
   categories:
     - app-editors
-- repo: msys2_msys2
-  subrepo: x86_64
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: 9.2.1453
-  origversion: 9.2.1453-2
-  status: outdated
-  summary: Vi Improved, a highly configurable, improved version of the vi text editor
-  licenses:
-    - spdx:Vim
-  categories:
-    - editors
 - repo: liguros_develop
   srcname: dev-util/xxd
   visiblename: dev-util/xxd
@@ -2198,6 +1927,23 @@
     - vim
   categories:
     - app-editors
+- repo: mageia_10
+  subrepo: core/updates
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-minimal
+    - vim-enhanced
+    - vim-X11
+  visiblename: vim
+  version: 9.2.1011
+  origversion: 9.2.1011-2.mga10
+  status: legacy
+  summary: VIsual editor iMproved
+  licenses:
+    - Charityware
+  categories:
+    - Editors
 - repo: liguros_develop
   srcname: app-editors/vim
   visiblename: app-editors/vim
@@ -2479,23 +2225,6 @@
     - vim-enhanced
     - vim-X11
   visiblename: vim
-  version: 9.2.1011
-  origversion: 9.2.1011-2.mga10
-  status: legacy
-  summary: VIsual editor iMproved
-  licenses:
-    - Charityware
-  categories:
-    - Editors
-- repo: mageia_10
-  subrepo: core/updates
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-minimal
-    - vim-enhanced
-    - vim-X11
-  visiblename: vim
   version: 9.2.1054
   origversion: 9.2.1054-1.mga10
   status: legacy
@@ -2558,17 +2287,6 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: vim
-  binname: vim
-  visiblename: vim
-  version: 9.2.1178
-  origversion: 9.2.1178-1
-  status: outdated
-  summary: Vi Improved, a highly configurable, improved version of the vi text editor
-  licenses:
-    - custom:vim
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: vim
   binname: gvim
   visiblename: gvim
   version: 9.2.1178
@@ -2588,6 +2306,28 @@
   summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
   licenses:
     - custom:vim
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.2.1178
+  origversion: 9.2.1178-1
+  status: outdated
+  summary: Vi Improved, a highly configurable, improved version of the vi text editor
+  licenses:
+    - custom:vim
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: vim
+  binname: vim-runtime
+  visiblename: vim-runtime
+  version: 9.2.1178
+  origversion: 9.2.1178-1
+  status: outdated
+  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
+  licenses:
+    - custom:vim
 - repo: manjaro_testing
   subrepo: extra
   srcname: vim
@@ -2610,28 +2350,6 @@
   summary: Vi Improved, a highly configurable, improved version of the vi text editor
   licenses:
     - custom:vim
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: vim
-  binname: vim-runtime
-  visiblename: vim-runtime
-  version: 9.2.1178
-  origversion: 9.2.1178-1
-  status: outdated
-  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
-  licenses:
-    - custom:vim
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: vim
-  binname: vim-runtime
-  visiblename: vim-runtime
-  version: 9.2.1453
-  origversion: 9.2.1453-1
-  status: outdated
-  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
-  licenses:
-    - custom:vim
 - repo: manjaro_unstable
   subrepo: extra
   srcname: vim
@@ -2646,6 +2364,17 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: vim
+  binname: vim-runtime
+  visiblename: vim-runtime
+  version: 9.2.1453
+  origversion: 9.2.1453-1
+  status: outdated
+  summary: Vi Improved, a highly configurable, improved version of the vi text editor (shared runtime)
+  licenses:
+    - custom:vim
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: vim
   binname: gvim
   visiblename: gvim
   version: 9.2.1453
@@ -2654,6 +2383,19 @@
   summary: Vi Improved, a highly configurable, improved version of the vi text editor (with advanced features, such as a GUI)
   licenses:
     - custom:vim
+- repo: msys2_msys2
+  subrepo: x86_64
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.2.1453
+  origversion: 9.2.1453-2
+  status: outdated
+  summary: Vi Improved, a highly configurable, improved version of the vi text editor
+  licenses:
+    - spdx:Vim
+  categories:
+    - editors
 - repo: nix_stable_26_05
   srcname: vim
   visiblename: vim
@@ -3811,6 +3553,16 @@
     - Vim and MIT
   categories:
     - Applications/Editors
+- repo: spack
+  srcname: vim
+  visiblename: vim
+  version: master
+  origversion: null
+  status: rolling
+  maintainers:
+    - sethrj@spack
+  licenses:
+    - Vim
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: vim
@@ -4036,6 +3788,15 @@
     - morr@netbsd.org
   categories:
     - editors
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: vim
+  visiblename: vim
+  version: 9.2.1417
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: pkgsrc_2026_3
   srcname: editors/vim-lang
   binname: vim-lang
@@ -4120,6 +3881,16 @@
     - morr@netbsd.org
   categories:
     - editors
+- repo: pclinuxos
+  srcname: vim
+  visiblename: vim
+  version: 9.1.1398
+  origversion: 9.1.1398-2pclos2025
+  status: outdated
+  summary: VIsual editor iMproved
+  categories:
+    - Editors
+  vulnerable: true
 - repo: pkgsrc_current
   srcname: editors/vim-lang
   binname: vim-lang
@@ -4205,6 +3976,15 @@
     - fallback-mnt-ravenports@repology
   categories:
     - editors
+- repo: slackware64_current
+  subrepo: slackware64
+  binname: vim-gvim
+  visiblename: vim-gvim
+  version: 9.2.1417
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
 - repo: scoop
   subrepo: main
   binname: vim
@@ -4261,24 +4041,6 @@
   status: outdated
   maintainers:
     - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: vim
-  visiblename: vim
-  version: 9.2.1417
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-- repo: slackware64_current
-  subrepo: slackware64
-  binname: vim-gvim
-  visiblename: vim-gvim
-  version: 9.2.1417
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
 - repo: solus
   srcname: vim
   binname: gvim
@@ -4320,26 +4082,6 @@
   categories:
     - debug
 - repo: spack
-  srcname: xxd-standalone
-  visiblename: xxd-standalone
-  version: 9.2.1054
-  origversion: null
-  status: outdated
-  maintainers:
-    - haampie@spack
-  licenses:
-    - Vim
-- repo: spack
-  srcname: vim
-  visiblename: vim
-  version: master
-  origversion: null
-  status: rolling
-  maintainers:
-    - sethrj@spack
-  licenses:
-    - Vim
-- repo: spack
   srcname: vim
   visiblename: vim
   version: 9.2.1342
@@ -4347,6 +4089,16 @@
   status: outdated
   maintainers:
     - sethrj@spack
+  licenses:
+    - Vim
+- repo: spack
+  srcname: xxd-standalone
+  visiblename: xxd-standalone
+  version: 9.2.1054
+  origversion: null
+  status: outdated
+  maintainers:
+    - haampie@spack
   licenses:
     - Vim
 - repo: stalix
@@ -4472,6 +4224,32 @@
 - repo: void_x86_64
   subrepo: x86_64
   srcname: vim
+  binname: gvim
+  visiblename: gvim
+  version: 9.2.1031
+  origversion: 9.2.1031_1
+  status: outdated
+  summary: Vim editor (vi clone) - GTK+ GUI
+  maintainers:
+    - leah@vuxu.org
+  licenses:
+    - Vim
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: vim
+  binname: gvim-huge
+  visiblename: gvim-huge
+  version: 9.2.1031
+  origversion: 9.2.1031_1
+  status: outdated
+  summary: Vim editor (vi clone) - GTK+ GUI - Huge (all features enabled)
+  maintainers:
+    - leah@vuxu.org
+  licenses:
+    - Vim
+- repo: void_x86_64
+  subrepo: x86_64
+  srcname: vim
   binname: vim
   visiblename: vim
   version: 9.2.1031
@@ -4547,32 +4325,6 @@
     - leah@vuxu.org
   licenses:
     - Vim
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: vim
-  binname: gvim
-  visiblename: gvim
-  version: 9.2.1031
-  origversion: 9.2.1031_1
-  status: outdated
-  summary: Vim editor (vi clone) - GTK+ GUI
-  maintainers:
-    - leah@vuxu.org
-  licenses:
-    - Vim
-- repo: void_x86_64
-  subrepo: x86_64
-  srcname: vim
-  binname: gvim-huge
-  visiblename: gvim-huge
-  version: 9.2.1031
-  origversion: 9.2.1031_1
-  status: outdated
-  summary: Vim editor (vi clone) - GTK+ GUI - Huge (all features enabled)
-  maintainers:
-    - leah@vuxu.org
-  licenses:
-    - Vim
 - repo: vylen
   subrepo: core
   srcname: vim
@@ -4587,7 +4339,71 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2832
+  version: 8.2.2786
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1403
+  origversion: 2:9.0.1403-1.amzn2.0.2
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: vim
+  visiblename: vim
+  version: 8.2.4256
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: slackware
+  binname: vim-gvim
+  visiblename: vim-gvim
+  version: 8.2.4256
+  origversion: null
+  status: legacy
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: vim
+  visiblename: vim
+  version: 9.1.2072
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: slackwarearm_15_0
+  subrepo: patches
+  binname: vim-gvim
+  visiblename: vim-gvim
+  version: 9.1.2028
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2845
   origversion: null
   status: legacy
   licenses:
@@ -4599,7 +4415,19 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2836
+  version: 8.2.2932
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.753
   origversion: null
   status: legacy
   licenses:
@@ -4611,7 +4439,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2840
+  version: 8.2.2622
   origversion: null
   status: legacy
   licenses:
@@ -4623,7 +4451,19 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2557
+  version: 8.2.3017
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.771
   origversion: null
   status: legacy
   licenses:
@@ -4635,7 +4475,31 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2559
+  version: 8.2.3020
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.824
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.921
   origversion: null
   status: legacy
   licenses:
@@ -4647,7 +4511,31 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2560
+  version: 8.2.3027
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2625
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: "8.1"
   origversion: null
   status: legacy
   licenses:
@@ -4660,18 +4548,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.2562
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2844
   origversion: null
   status: legacy
   licenses:
@@ -4703,12 +4579,17 @@
   categories:
     - Text
   vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.4.460
-  origversion: 7.4.460-1
-  status: outdated
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2572
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: npackd_stable
   srcname: org.vim.Vim
@@ -4750,7 +4631,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2590
+  version: 8.2.2646
   origversion: null
   status: legacy
   licenses:
@@ -4762,7 +4643,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2601
+  version: 8.2.2648
   origversion: null
   status: legacy
   licenses:
@@ -4774,7 +4655,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2845
+  version: 8.2.2650
   origversion: null
   status: legacy
   licenses:
@@ -4786,7 +4667,19 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2607
+  version: 8.2.2653
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.423
   origversion: null
   status: legacy
   licenses:
@@ -4798,7 +4691,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2846
+  version: 8.2.3046
   origversion: null
   status: legacy
   licenses:
@@ -4810,7 +4703,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2608
+  version: 8.2.3049
   origversion: null
   status: legacy
   licenses:
@@ -4822,7 +4715,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2610
+  version: 8.2.2673
   origversion: null
   status: legacy
   licenses:
@@ -4830,16 +4723,169 @@
   categories:
     - Text
   vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2677
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2679
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2681
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2706
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2712
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2725
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2799
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2730
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2735
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2738
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2741
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2753
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2756
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-19.el8_6.4
-  status: outdated
+  version: 9.0.1403
+  origversion: 2:9.0.1403-1.amzn2.0.1
+  status: legacy
   summary: The VIM editor
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - Vim and MIT
   categories:
@@ -4849,7 +4895,164 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2847
+  version: 8.2.2758
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.828
+  origversion: 2:9.0.828-1.1.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2760
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 7.4.160
+  origversion: 2:7.4.160-4.amzn2.0.16
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim
+  categories:
+    - Applications/Editors
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.1.1602
+  origversion: 2:8.1.1602-1.amzn2
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.179
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.3642
+  origversion: 2:8.2.3642-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.4006
+  origversion: 2:8.2.4006-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.4314
+  origversion: 2:8.2.4314-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.4428
+  origversion: 2:8.2.4428-1.amzn2.0.3
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.4857
+  origversion: 2:8.2.4857-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 8.2.5172
+  origversion: 2:8.2.5172-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1006
+  origversion: 2:9.0.1006-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2767
   origversion: null
   status: legacy
   licenses:
@@ -4861,7 +5064,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2619
+  version: 8.2.2771
   origversion: null
   status: legacy
   licenses:
@@ -4869,16 +5072,13 @@
   categories:
     - Text
   vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-22.el8_10.3
-  status: outdated
+  version: 9.0.1160
+  origversion: 2:9.0.1160-1.amzn2.0.1
+  status: legacy
   summary: The VIM editor
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - Vim and MIT
   categories:
@@ -4888,7 +5088,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2850
+  version: 8.2.2772
   origversion: null
   status: legacy
   licenses:
@@ -4896,35 +5096,53 @@
   categories:
     - Text
   vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-21.el8_10
-  status: outdated
+  version: 9.0.1314
+  origversion: 2:9.0.1314-1.amzn2.0.1
+  status: legacy
   summary: The VIM editor
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - Vim and MIT
   categories:
     - Unspecified
   vulnerable: true
-- repo: almalinux_8
-  subrepo: BaseOS
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2779
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-22.el8_10.1
-  status: outdated
+  version: 9.0.1367
+  origversion: 2:9.0.1367-1.amzn2.0.1
+  status: legacy
   summary: The VIM editor
-  maintainers:
-    - packager@almalinux.org
   licenses:
     - Vim and MIT
   categories:
     - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2783
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
@@ -5001,6 +5219,54 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2800
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2803
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2817
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2818
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: vim
@@ -5031,6 +5297,18 @@
   categories:
     - Unspecified
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2808
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
 - repo: almalinux_8
   subrepo: BaseOS
   srcname: vim
@@ -5046,59 +5324,51 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 7.4.160
-  origversion: 2:7.4.160-2.amzn2
+  version: 8.2.4006
+  origversion: 2:8.2.4006-1.2.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
-    - Vim
+    - Vim and MIT
   categories:
-    - Applications/Editors
+    - Unspecified
   vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 7.4.160
-  origversion: 2:7.4.160-4.amzn2.0.16
+  version: 8.2.4314
+  origversion: 2:8.2.4314-1.1.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
-    - Vim
+    - Vim and MIT
   categories:
-    - Applications/Editors
+    - Unspecified
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2622
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2625
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 8.1.1602
-  origversion: 2:8.1.1602-1.amzn2
+  version: 8.2.4621
+  origversion: 2:8.2.4621-1.1.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 8.2.4877
+  origversion: 2:8.2.4877-1.1.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
@@ -5110,7 +5380,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2632
+  version: 8.2.2811
   origversion: null
   status: legacy
   licenses:
@@ -5118,17 +5388,250 @@
   categories:
     - Text
   vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 8.2.3642
-  origversion: 2:8.2.3642-1.amzn2.0.1
+  version: 8.2.5172
+  origversion: 2:8.2.5172-1.1.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
     - Vim and MIT
   categories:
     - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1006
+  origversion: 2:9.0.1006-1.1.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1160
+  origversion: 2:9.0.1160-1.1.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1367
+  origversion: 2:9.0.1367-1.73.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1403
+  origversion: 2:9.0.1403-1.76.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2814
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2820
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2822
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2825
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2831
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2832
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2836
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2840
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.3060
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.256
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2844
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2846
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2847
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2850
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.VimRuntime
+  binname: org.vim.VimRuntime
+  visiblename: Vim runtime
+  version: "8.1"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: npackd_stable
   srcname: org.vim.Vim
@@ -5142,61 +5645,83 @@
   categories:
     - Text
   vulnerable: true
-- repo: adelie_current
-  subrepo: system
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: 9.1.0378
-  origversion: 9.1.0378-r0
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2860
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2863
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2871
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: "8.2"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2886
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.VimRuntime
+  binname: org.vim.VimRuntime
+  visiblename: Vim runtime
+  version: "8.2"
+  origversion: null
   status: outdated
-  summary: advanced text editor
-  maintainers:
-    - sheila@vulpine.house
   licenses:
-    - Vim
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4006
-  origversion: 2:8.2.4006-1.amzn2.0.1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1882
-  origversion: 2:9.0.1882-1.amzn2.0.2
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1882
-  origversion: 2:9.0.1882-1.amzn2.0.3
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
+    - Text
   vulnerable: true
 - repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2648
+  version: 8.2.2873
   origversion: null
   status: legacy
   licenses:
@@ -5204,73 +5729,11 @@
   categories:
     - Text
   vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.1314
-  origversion: 7.3.1314-1
-  status: legacy
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.237
-  origversion: 7.3.237-1
-  status: legacy
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4314
-  origversion: 2:8.2.4314-1.amzn2.0.1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4428
-  origversion: 2:8.2.4428-1.amzn2.0.3
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4857
-  origversion: 2:8.2.4857-1.amzn2.0.1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 8.2.5172
-  origversion: 2:8.2.5172-1.amzn2.0.1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2637
+  version: 8.2.2557
   origversion: null
   status: legacy
   licenses:
@@ -5278,83 +5741,155 @@
   categories:
     - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1006
-  origversion: 2:9.0.1006-1.amzn2.0.1
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2559
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1160
-  origversion: 2:9.0.1160-1.amzn2.0.1
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2560
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1314
-  origversion: 2:9.0.1314-1.amzn2.0.1
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2875
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1367
-  origversion: 2:9.0.1367-1.amzn2.0.1
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2876
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1403
-  origversion: 2:9.0.1403-1.amzn2.0.1
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2878
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1403
-  origversion: 2:9.0.1403-1.amzn2.0.2
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2879
+  origversion: null
   status: legacy
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2885
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2890
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2891
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2897
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2907
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2914
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: npackd_stable
   srcname: vim-huge
   binname: vim-huge
   visiblename: Vim huge
-  version: 8.0.1118
+  version: 7.4.373
   origversion: null
   status: legacy
   licenses:
@@ -5362,152 +5897,52 @@
   categories:
     - Text
   vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: vim
-  visiblename: vim
-  version: 9.1.2072
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2920
   origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: patches
-  binname: vim-gvim
-  visiblename: vim-gvim
-  version: 9.1.2028
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: distri
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.2"
-  origversion: 8.2-5
-  status: outdated
-  vulnerable: true
-- repo: aix_osp
-  srcname: vim
-  visiblename: vim
-  version: 7.3.353
-  origversion: 7.3.353-1
   status: legacy
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-13.el8
-  status: outdated
-  summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-15.el8
-  status: outdated
-  summary: The VIM editor
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2929
+  origversion: null
+  status: legacy
   licenses:
-    - Vim and MIT
+    - GPLv2
   categories:
-    - Unspecified
+    - Text
   vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2938
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: centos_8
+  subrepo: BaseOS
   srcname: vim
   visiblename: vim
   version: 8.0.1763
   origversion: 2:8.0.1763-16.el8
   status: outdated
   summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8_5.12
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8_5.13
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8_5.4
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-19.el8_6.2
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1592
-  origversion: 2:9.0.1592-1.amzn2.0.1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: eurolinux_8
-  subrepo: baseos
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-19.el8_6.4
-  status: outdated
-  summary: The VIM editor
+  maintainers:
+    - bugs@centos.org
   licenses:
     - Vim and MIT
   categories:
@@ -5517,7 +5952,7 @@
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
-  version: 8.2.2646
+  version: 8.2.2619
   origversion: null
   status: legacy
   licenses:
@@ -5525,11 +5960,216 @@
   categories:
     - Text
   vulnerable: true
-- repo: amazon_2
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.3
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2946
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2956
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2961
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2601
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2607
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2965
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2968
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2608
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2973
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2976
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 8.0.604
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2984
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2994
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2999
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2610
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.3013
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 9.0.1882
-  origversion: 2:9.0.1882-1.amzn2.0.1
+  version: 9.0.1587
+  origversion: 2:9.0.1587-1.79.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
@@ -5537,12 +6177,44 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: aix_osp
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.3033
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2632
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
   srcname: vim
   visiblename: vim
-  version: 7.3.475
-  origversion: 7.3.475-1
-  status: legacy
+  version: 8.0.1763
+  origversion: 2:8.0.1763-22.el8_10.3
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: adelie_current
   subrepo: system
@@ -5553,6 +6225,20 @@
   origversion: 9.1.0378-r0
   status: outdated
   summary: advanced text editor (debug symbols)
+  maintainers:
+    - sheila@vulpine.house
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: adelie_current
+  subrepo: system
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.1.0378
+  origversion: 9.1.0378-r0
+  status: outdated
+  summary: advanced text editor
   maintainers:
     - sheila@vulpine.house
   licenses:
@@ -5691,6 +6377,135 @@
   origversion: 7.3.1242-1
   status: legacy
   vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.1314
+  origversion: 7.3.1314-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.138
+  origversion: 7.3.138-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.237
+  origversion: 7.3.237-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.353
+  origversion: 7.3.353-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.475
+  origversion: 7.3.475-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.600
+  origversion: 7.3.600-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.661
+  origversion: 7.3.661-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.762
+  origversion: 7.3.762-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.3.831
+  origversion: 7.3.831-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.4.052
+  origversion: 7.4.052-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.4.355
+  origversion: 7.4.355-1
+  status: legacy
+  vulnerable: true
+- repo: aix_osp
+  srcname: vim
+  visiblename: vim
+  version: 7.4.460
+  origversion: 7.4.460-1
+  status: outdated
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-19.el8_6.4
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-21.el8_10
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: almalinux_8
+  subrepo: BaseOS
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-22.el8_10.1
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
   srcname: vim
@@ -5713,6 +6528,18 @@
     - Vim and MIT
   categories:
     - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.3036
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: almalinux_9
   subrepo: BaseOS
@@ -5821,18 +6648,6 @@
   licenses:
     - Vim
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2661
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
 - repo: alpine_3_18
   subrepo: main
   srcname: vim
@@ -5850,6 +6665,20 @@
 - repo: alpine_3_19
   subrepo: main
   srcname: vim
+  binname: gvim
+  visiblename: gvim
+  version: 9.0.2127
+  origversion: 9.0.2127-r0
+  status: outdated
+  summary: advanced text editor, with GUI
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: vim
   binname: vim
   visiblename: vim
   version: 9.0.2127
@@ -5889,25 +6718,12 @@
   licenses:
     - Vim
   vulnerable: true
-- repo: alpine_3_19
-  subrepo: main
-  srcname: vim
-  binname: vim-tutor
-  visiblename: vim-tutor
-  version: 9.0.2127
-  origversion: 9.0.2127-r0
-  status: outdated
-  summary: vim tutor and tutor files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
-  version: 9.0.2081
-  origversion: 2:9.0.2081-1.amzn2.0.1
+  version: 9.0.1712
+  origversion: 2:9.0.1712-1.82.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
@@ -5918,6 +6734,20 @@
 - repo: alpine_3_19
   subrepo: main
   srcname: vim
+  binname: vim-tutor
+  visiblename: vim-tutor
+  version: 9.0.2127
+  origversion: 9.0.2127-r0
+  status: outdated
+  summary: vim tutor and tutor files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_19
+  subrepo: main
+  srcname: vim
   binname: vimdiff
   visiblename: vimdiff
   version: 9.0.2127
@@ -5943,13 +6773,13 @@
   licenses:
     - Vim
   vulnerable: true
-- repo: alpine_3_19
+- repo: alpine_3_20
   subrepo: main
   srcname: vim
   binname: gvim
   visiblename: gvim
-  version: 9.0.2127
-  origversion: 9.0.2127-r0
+  version: 9.1.0707
+  origversion: 9.1.0707-r0
   status: outdated
   summary: advanced text editor, with GUI
   maintainers:
@@ -6036,20 +6866,6 @@
   origversion: 9.1.0707-r0
   status: outdated
   summary: tool to make (or reverse) a hex dump
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_20
-  subrepo: main
-  srcname: vim
-  binname: gvim
-  visiblename: gvim
-  version: 9.1.0707
-  origversion: 9.1.0707-r0
-  status: outdated
-  summary: advanced text editor, with GUI
   maintainers:
     - ncopa@alpinelinux.org
   licenses:
@@ -6069,221 +6885,237 @@
   licenses:
     - Vim
   vulnerable: true
-- repo: amazon_2
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1712
+  origversion: 2:9.0.1712-1.83.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: Improved vi-style text editor
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: vim-common
+  visiblename: vim-common
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: Improved vi-style text editor
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: vim-doc
+  visiblename: vim-doc
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: Improved vi-style text editor (documentation)
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: vim-tutor
+  visiblename: vim-tutor
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: vim tutor and tutor files
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: vimdiff
+  visiblename: vimdiff
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: view file diffs in vim
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_21
+  subrepo: main
+  srcname: vim
+  binname: xxd
+  visiblename: xxd
+  version: 9.1.1105
+  origversion: 9.1.1105-r0
+  status: outdated
+  summary: tool to make (or reverse) a hex dump
+  maintainers:
+    - ncopa@alpinelinux.org
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: gvim
+  visiblename: gvim
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: advanced text editor, with GUI
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: Improved vi-style text editor
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: vim-common
+  visiblename: vim-common
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: Improved vi-style text editor
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: vim-doc
+  visiblename: vim-doc
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: Improved vi-style text editor (documentation)
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: vim-tutor
+  visiblename: vim-tutor
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: vim tutor and tutor files
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.1712
+  origversion: 2:9.0.1712-1.84.amzn1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: vimdiff
+  visiblename: vimdiff
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: view file diffs in vim
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: alpine_3_22
+  subrepo: main
+  srcname: vim
+  binname: xxd
+  visiblename: xxd
+  version: 9.1.1566
+  origversion: 9.1.1566-r0
+  status: outdated
+  summary: tool to make (or reverse) a hex dump
+  maintainers:
+    - cielesti@protonmail.com
+  licenses:
+    - Vim
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
   srcname: vim
   visiblename: vim
   version: 9.0.2120
-  origversion: 2:9.0.2120-1.amzn2.0.1
+  origversion: 2:9.0.2120-1.87.amzn1
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_1
+  subrepo: updates
+  srcname: vim
+  visiblename: vim
+  version: 9.0.475
+  origversion: 2:9.0.475-1.1.amzn1
   status: legacy
   summary: The VIM editor
   licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: Improved vi-style text editor
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: vim-common
-  visiblename: vim-common
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: Improved vi-style text editor
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: vim-doc
-  visiblename: vim-doc
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: Improved vi-style text editor (documentation)
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: vim-tutor
-  visiblename: vim-tutor
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: vim tutor and tutor files
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: vimdiff
-  visiblename: vimdiff
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: view file diffs in vim
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_21
-  subrepo: main
-  srcname: vim
-  binname: xxd
-  visiblename: xxd
-  version: 9.1.1105
-  origversion: 9.1.1105-r0
-  status: outdated
-  summary: tool to make (or reverse) a hex dump
-  maintainers:
-    - ncopa@alpinelinux.org
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: gvim
-  visiblename: gvim
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: advanced text editor, with GUI
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: Improved vi-style text editor
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: vim-common
-  visiblename: vim-common
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: Improved vi-style text editor
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: vim-doc
-  visiblename: vim-doc
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: Improved vi-style text editor (documentation)
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: vim-tutor
-  visiblename: vim-tutor
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: vim tutor and tutor files
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.2153
-  origversion: 2:9.0.2153-1.amzn2.0.1
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: vimdiff
-  visiblename: vimdiff
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: view file diffs in vim
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: alpine_3_22
-  subrepo: main
-  srcname: vim
-  binname: xxd
-  visiblename: xxd
-  version: 9.1.1566
-  origversion: 9.1.1566-r0
-  status: outdated
-  summary: tool to make (or reverse) a hex dump
-  maintainers:
-    - cielesti@protonmail.com
-  licenses:
-    - Vim
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.2153
-  origversion: 2:9.0.2153-1.amzn2.0.10
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+    - Vim and MIT
   categories:
     - Unspecified
   vulnerable: true
@@ -6291,13 +7123,25 @@
   srcname: vim
   visiblename: vim
   version: 9.0.2153
-  origversion: 2:9.0.2153-1.amzn2.0.11
+  origversion: 2:9.0.2153-1.amzn2.0.8
   status: outdated
   summary: The VIM editor
   licenses:
     - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
   categories:
     - Unspecified
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.3043
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: amazon_1
   subrepo: main
@@ -6351,129 +7195,11 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.2.4006
-  origversion: 2:8.2.4006-1.2.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4314
-  origversion: 2:8.2.4314-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4621
-  origversion: 2:8.2.4621-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 8.2.4877
-  origversion: 2:8.2.4877-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 8.2.5172
-  origversion: 2:8.2.5172-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1006
-  origversion: 2:9.0.1006-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1160
-  origversion: 2:9.0.1160-1.1.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1367
-  origversion: 2:9.0.1367-1.73.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1403
-  origversion: 2:9.0.1403-1.76.amzn1
-  status: legacy
-  summary: The VIM editor
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1587
-  origversion: 2:9.0.1587-1.79.amzn1
+  version: 9.0.1592
+  origversion: 2:9.0.1592-1.amzn2.0.1
   status: legacy
   summary: The VIM editor
   licenses:
@@ -6481,27 +7207,11 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8_5.4
-  status: outdated
-  summary: The VIM editor
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_1
-  subrepo: updates
-  srcname: vim
-  visiblename: vim
-  version: 9.0.1712
-  origversion: 2:9.0.1712-1.82.amzn1
+  version: 9.0.1882
+  origversion: 2:9.0.1882-1.amzn2.0.1
   status: legacy
   summary: The VIM editor
   licenses:
@@ -6509,12 +7219,11 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 9.0.1712
-  origversion: 2:9.0.1712-1.83.amzn1
+  version: 9.0.1882
+  origversion: 2:9.0.1882-1.amzn2.0.2
   status: legacy
   summary: The VIM editor
   licenses:
@@ -6522,12 +7231,11 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 9.0.1712
-  origversion: 2:9.0.1712-1.84.amzn1
+  version: 9.0.1882
+  origversion: 2:9.0.1882-1.amzn2.0.3
   status: legacy
   summary: The VIM editor
   licenses:
@@ -6535,12 +7243,35 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 9.0.2081
+  origversion: 2:9.0.2081-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
   srcname: vim
   visiblename: vim
   version: 9.0.2120
-  origversion: 2:9.0.2120-1.87.amzn1
+  origversion: 2:9.0.2120-1.amzn2.0.1
+  status: legacy
+  summary: The VIM editor
+  licenses:
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: amazon_2
+  srcname: vim
+  visiblename: vim
+  version: 9.0.2153
+  origversion: 2:9.0.2153-1.amzn2.0.1
   status: outdated
   summary: The VIM editor
   licenses:
@@ -6548,29 +7279,27 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 9.0.475
-  origversion: 2:9.0.475-1.1.amzn1
-  status: legacy
+  version: 9.0.2153
+  origversion: 2:9.0.2153-1.amzn2.0.10
+  status: outdated
   summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
   categories:
     - Unspecified
   vulnerable: true
-- repo: amazon_1
-  subrepo: updates
+- repo: amazon_2
   srcname: vim
   visiblename: vim
-  version: 9.0.828
-  origversion: 2:9.0.828-1.1.amzn1
-  status: legacy
+  version: 9.0.2153
+  origversion: 2:9.0.2153-1.amzn2.0.11
+  status: outdated
   summary: The VIM editor
   licenses:
-    - Vim and MIT
+    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
   categories:
     - Unspecified
   vulnerable: true
@@ -6585,18 +7314,6 @@
     - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
   categories:
     - Unspecified
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2730
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
   vulnerable: true
 - repo: amazon_2
   srcname: vim
@@ -6651,18 +7368,6 @@
   visiblename: vim
   version: 9.0.2153
   origversion: 2:9.0.2153-1.amzn2.0.7
-  status: outdated
-  summary: The VIM editor
-  licenses:
-    - Vim AND LGPL-2.1-or-later AND MIT AND GPL-1.0-only AND (GPL-2.0-only OR Vim) AND Apache-2.0 AND BSD-2-Clause AND BSD-3-Clause AND GPL-2.0-or-later AND GPL-3.0-or-later AND OPUBL-1.0
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: amazon_2
-  srcname: vim
-  visiblename: vim
-  version: 9.0.2153
-  origversion: 2:9.0.2153-1.amzn2.0.8
   status: outdated
   summary: The VIM editor
   licenses:
@@ -6811,21 +7516,6 @@
     - team+vim@tracker.debian.org
     - jamessan@debian.org
   vulnerable: true
-- repo: centos_stream_8
-  subrepo: BaseOS
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8_5.7
-  status: outdated
-  summary: The VIM editor
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: apertis_v2027
   subrepo: v2027dev1/target
   srcname: vim
@@ -6862,21 +7552,6 @@
   categories:
     - Applications/Editors
   vulnerable: true
-- repo: cygwin
-  srcname: vim
-  binname: vim-doc
-  visiblename: vim-doc
-  version: 9.1.1952
-  origversion: 9.1.1952-1
-  status: outdated
-  summary: Vi IMproved - enhanced vi editor
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - Vim
-  categories:
-    - Editors
-  vulnerable: true
 - repo: centos_7
   subrepo: updates
   srcname: vim
@@ -6889,21 +7564,6 @@
     - Vim
   categories:
     - Applications/Editors
-  vulnerable: true
-- repo: centos_8
-  subrepo: BaseOS
-  srcname: vim
-  visiblename: vim
-  version: 8.0.1763
-  origversion: 2:8.0.1763-16.el8
-  status: outdated
-  summary: The VIM editor
-  maintainers:
-    - bugs@centos.org
-  licenses:
-    - Vim and MIT
-  categories:
-    - Unspecified
   vulnerable: true
 - repo: centos_stream_8
   subrepo: BaseOS
@@ -6971,6 +7631,36 @@
   visiblename: vim
   version: 8.0.1763
   origversion: 2:8.0.1763-16.el8_5.3
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8_5.4
+  status: outdated
+  summary: The VIM editor
+  maintainers:
+    - bugs@centos.org
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: centos_stream_8
+  subrepo: BaseOS
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8_5.7
   status: outdated
   summary: The VIM editor
   maintainers:
@@ -7086,21 +7776,6 @@
     - Vim and MIT
   categories:
     - Unspecified
-  vulnerable: true
-- repo: cygwin
-  srcname: vim
-  binname: vim-minimal
-  visiblename: vim-minimal
-  version: 9.1.1952
-  origversion: 9.1.1952-1
-  status: outdated
-  summary: Vi IMproved - enhanced vi editor
-  maintainers:
-    - marco.atzeri@cygwin
-  licenses:
-    - Vim
-  categories:
-    - Base
   vulnerable: true
 - repo: centos_stream_9
   subrepo: BaseOS
@@ -7270,18 +7945,6 @@
   status: outdated
   summary: A highly configurable text editor for efficiently creating and changing any kind of text (tux build). Vanilla build of vim, compiled with all features enabled. 'Right click > edit with vim' support included. Vim and gVim launchers are added to PATH.
   vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2735
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
 - repo: chocolatey
   binname: vim-tux.install
   visiblename: Vim Tux (Install)
@@ -7321,6 +7984,18 @@
   origversion: null
   status: outdated
   summary: 64bit build of vim, compiled with all features enabled. This portable package does not generate the various .bat files (vimdiff.bat gvimdiff.bat view.bat and etc).
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2637
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: chocolatey
   binname: vim-x86
@@ -7518,6 +8193,18 @@
   categories:
     - Editors
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: "8"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
 - repo: cygwin
   srcname: vim
   binname: vim-debuginfo
@@ -7535,6 +8222,36 @@
   vulnerable: true
 - repo: cygwin
   srcname: vim
+  binname: vim-doc
+  visiblename: vim-doc
+  version: 9.1.1952
+  origversion: 9.1.1952-1
+  status: outdated
+  summary: Vi IMproved - enhanced vi editor
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - Vim
+  categories:
+    - Editors
+  vulnerable: true
+- repo: cygwin
+  srcname: vim
+  binname: vim-minimal
+  visiblename: vim-minimal
+  version: 9.1.1952
+  origversion: 9.1.1952-1
+  status: outdated
+  summary: Vi IMproved - enhanced vi editor
+  maintainers:
+    - marco.atzeri@cygwin
+  licenses:
+    - Vim
+  categories:
+    - Base
+  vulnerable: true
+- repo: cygwin
+  srcname: vim
   binname: xxd
   visiblename: xxd
   version: 9.1.1952
@@ -7547,18 +8264,6 @@
     - Vim
   categories:
     - Editors
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2738
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
   vulnerable: true
 - repo: debian_11
   subrepo: bullseye/main
@@ -7735,6 +8440,118 @@
   categories:
     - editors
   vulnerable: true
+- repo: distri
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.2"
+  origversion: 8.2-5
+  status: outdated
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-13.el8
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-15.el8
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8_5.12
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8_5.13
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-16.el8_5.4
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-19.el8_6.2
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
+- repo: eurolinux_8
+  subrepo: baseos
+  srcname: vim
+  visiblename: vim
+  version: 8.0.1763
+  origversion: 2:8.0.1763-19.el8_6.4
+  status: outdated
+  summary: The VIM editor
+  licenses:
+    - Vim and MIT
+  categories:
+    - Unspecified
+  vulnerable: true
 - repo: eurolinux_9
   subrepo: baseos
   srcname: vim
@@ -7818,6 +8635,20 @@
     - Vim and MIT
   categories:
     - Unspecified
+  vulnerable: true
+- repo: nix_stable_24_05
+  srcname: vim-full
+  visiblename: vim-full
+  version: 9.1.0765
+  origversion: null
+  status: outdated
+  summary: The most popular clone of the VI editor
+  maintainers:
+    - janne@hess.ooo
+    - eduardo@eduardoquiros.com
+    - philip.taron@gmail.com
+  licenses:
+    - Vim
   vulnerable: true
 - repo: fedora_40
   subrepo: updates
@@ -7999,50 +8830,43 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: nix_stable_24_05
-  srcname: vim-darwin
-  visiblename: vim-darwin
-  version: 9.1.0765
-  origversion: null
+- repo: ibmi
+  srcname: vim
+  binnames:
+    - vim
+  visiblename: vim
+  version: "9.1"
+  origversion: 9.1-1
   status: outdated
-  maintainers:
-    - fallback-mnt-nix@repology
+  summary: Vi IMproved
+  licenses:
+    - Vim
+  categories:
+    - Unspecified
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "7.4"
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2590
   origversion: null
   status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.0"
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2661
   origversion: null
   status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: hppa_32
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.2"
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_32
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.0"
-  origversion: null
-  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: gentoo
   srcname: app-editors/vim-core
@@ -8060,33 +8884,6 @@
     - vim
   categories:
     - app-editors
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.0"
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "8.2"
-  origversion: null
-  status: legacy
-  vulnerable: true
-- repo: hpux_11_31
-  subrepo: ia64_64
-  srcname: vim
-  binname: vim
-  visiblename: vim
-  version: "9.2"
-  origversion: null
-  status: outdated
   vulnerable: true
 - repo: gentoo
   srcname: app-editors/gvim
@@ -8149,6 +8946,18 @@
   status: outdated
   summary: Text editor based on vi
   vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.VimRuntime
+  binname: org.vim.VimRuntime
+  visiblename: Vim runtime
+  version: "8"
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
 - repo: gobolinux
   srcname: Vim
   visiblename: Vim
@@ -8178,295 +8987,68 @@
   categories:
     - app-editors
   vulnerable: true
-- repo: ibmi
+- repo: hpux_11_31
+  subrepo: hppa_32
   srcname: vim
-  binnames:
-    - vim
+  binname: vim
   visiblename: vim
-  version: "9.1"
-  origversion: 9.1-1
-  status: outdated
-  summary: Vi IMproved
-  licenses:
-    - Vim
-  categories:
-    - Unspecified
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2668
+  version: "7.4"
   origversion: null
   status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
   vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.1.1652
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.0"
   origversion: null
-  status: outdated
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
+  status: legacy
   vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.1.1652
+- repo: hpux_11_31
+  subrepo: hppa_32
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.2"
   origversion: null
-  status: outdated
-  summary: vim and gvim shared files
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
+  status: legacy
   vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.1.1652
+- repo: hpux_11_31
+  subrepo: ia64_32
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.0"
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.0"
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "8.2"
+  origversion: null
+  status: legacy
+  vulnerable: true
+- repo: hpux_11_31
+  subrepo: ia64_64
+  srcname: vim
+  binname: vim
+  visiblename: vim
+  version: "9.2"
   origversion: null
   status: outdated
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2741
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.1.0794
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.1.0794
-  origversion: null
-  status: legacy
-  summary: vim and gvim shared files
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.1.0794
-  origversion: null
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.1.1436
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.1.1436
-  origversion: 9.1.1436-r1
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.1.1436
-  origversion: null
-  status: legacy
-  summary: vim and gvim shared files
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.1.1436
-  origversion: 9.1.1436-r1
-  status: legacy
-  summary: vim and gvim shared files
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.1.1436
-  origversion: 9.1.1436-r1
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.1.1436
-  origversion: null
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim
-  visiblename: app-editors/vim
-  version: 9.1.1500
-  origversion: null
-  status: legacy
-  summary: Vim, an improved vi-style text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/vim-core
-  visiblename: app-editors/vim-core
-  version: 9.1.1500
-  origversion: null
-  status: legacy
-  summary: vim and gvim shared files
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2572
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: liguros_stable
-  srcname: app-editors/gvim
-  visiblename: app-editors/gvim
-  version: 9.1.1500
-  origversion: null
-  status: legacy
-  summary: GUI version of the Vim text editor
-  maintainers:
-    - xxc3ncoredxx@gmail.com
-    - vim@gentoo.org
-    - proxy-maint@gentoo.org
-  licenses:
-    - vim
-  categories:
-    - app-editors
   vulnerable: true
 - repo: liguros_stable
   srcname: dev-util/xxd
@@ -8483,29 +9065,269 @@
   categories:
     - dev-util
   vulnerable: true
-- repo: mx_23_testing
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-gui-common
-    - vim-runtime
-    - vim-doc
-    - vim-tiny
-    - vim
-    - vim-gtk3
-    - vim-nox
-    - vim-motif
-    - vim-athena
-    - xxd
-  visiblename: vim
-  version: 9.1.1385
-  origversion: 2:9.1.1385-1~mx23+1
+- repo: liguros_stable
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.1.1652
+  origversion: null
   status: outdated
+  summary: Vim, an improved vi-style text editor
   maintainers:
-    - stevep@mxlinux.org
-    - jamessan@debian.org
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
   categories:
-    - editors
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.1.1652
+  origversion: null
+  status: outdated
+  summary: vim and gvim shared files
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.1.1652
+  origversion: null
+  status: outdated
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2668
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.1.0794
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.1.0794
+  origversion: null
+  status: legacy
+  summary: vim and gvim shared files
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.1.0794
+  origversion: null
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.1.1436
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.1.1436
+  origversion: 9.1.1436-r1
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.1.1436
+  origversion: null
+  status: legacy
+  summary: vim and gvim shared files
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.1.1436
+  origversion: 9.1.1436-r1
+  status: legacy
+  summary: vim and gvim shared files
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.1.1436
+  origversion: 9.1.1436-r1
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.1.1436
+  origversion: null
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim
+  visiblename: app-editors/vim
+  version: 9.1.1500
+  origversion: null
+  status: legacy
+  summary: Vim, an improved vi-style text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/vim-core
+  visiblename: app-editors/vim-core
+  version: 9.1.1500
+  origversion: null
+  status: legacy
+  summary: vim and gvim shared files
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: liguros_stable
+  srcname: app-editors/gvim
+  visiblename: app-editors/gvim
+  version: 9.1.1500
+  origversion: null
+  status: legacy
+  summary: GUI version of the Vim text editor
+  maintainers:
+    - xxc3ncoredxx@gmail.com
+    - vim@gentoo.org
+    - proxy-maint@gentoo.org
+  licenses:
+    - vim
+  categories:
+    - app-editors
+  vulnerable: true
+- repo: npackd_stable
+  srcname: org.vim.Vim
+  binname: org.vim.Vim
+  visiblename: Vim
+  version: 8.2.2591
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
   vulnerable: true
 - repo: liguros_develop
   srcname: app-editors/gvim
@@ -8558,19 +9380,74 @@
   categories:
     - app-editors
   vulnerable: true
+- repo: mageia_10
+  subrepo: core/release
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-minimal
+    - vim-enhanced
+    - vim-X11
+  visiblename: vim
+  version: 9.2.538
+  origversion: 9.2.538-1.mga10
+  status: legacy
+  summary: VIsual editor iMproved
+  licenses:
+    - Charityware
+  categories:
+    - Editors
+  vulnerable: true
 - repo: nix_stable_24_05
-  srcname: vim-full
-  visiblename: vim-full
+  srcname: vim-darwin
+  visiblename: vim-darwin
   version: 9.1.0765
   origversion: null
   status: outdated
-  summary: The most popular clone of the VI editor
   maintainers:
-    - janne@hess.ooo
-    - eduardo@eduardoquiros.com
-    - philip.taron@gmail.com
+    - fallback-mnt-nix@repology
+  vulnerable: true
+- repo: mageia_10
+  subrepo: core/updates
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-minimal
+    - vim-enhanced
+    - vim-X11
+  visiblename: vim
+  version: 9.2.782
+  origversion: 9.2.782-1.mga10
+  status: legacy
+  summary: VIsual editor iMproved
   licenses:
-    - Vim
+    - Charityware
+  categories:
+    - Editors
+  vulnerable: true
+- repo: mx_23_testing
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-gui-common
+    - vim-runtime
+    - vim-doc
+    - vim-tiny
+    - vim
+    - vim-gtk3
+    - vim-nox
+    - vim-motif
+    - vim-athena
+    - xxd
+  visiblename: vim
+  version: 9.1.1385
+  origversion: 2:9.1.1385-1~mx23+1
+  status: outdated
+  maintainers:
+    - stevep@mxlinux.org
+    - jamessan@debian.org
+  categories:
+    - editors
   vulnerable: true
 - repo: mx_25
   subrepo: main
@@ -8597,42 +9474,6 @@
   categories:
     - editors
   vulnerable: true
-- repo: mageia_10
-  subrepo: core/release
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-minimal
-    - vim-enhanced
-    - vim-X11
-  visiblename: vim
-  version: 9.2.538
-  origversion: 9.2.538-1.mga10
-  status: legacy
-  summary: VIsual editor iMproved
-  licenses:
-    - Charityware
-  categories:
-    - Editors
-  vulnerable: true
-- repo: mageia_10
-  subrepo: core/updates
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-minimal
-    - vim-enhanced
-    - vim-X11
-  visiblename: vim
-  version: 9.2.782
-  origversion: 9.2.782-1.mga10
-  status: legacy
-  summary: VIsual editor iMproved
-  licenses:
-    - Charityware
-  categories:
-    - Editors
-  vulnerable: true
 - repo: nix_stable_24_05
   srcname: vim
   visiblename: vim
@@ -8799,666 +9640,6 @@
   binname: org.vim.VimRuntime
   visiblename: Vim runtime
   version: "7.4"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: "8"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.VimRuntime
-  binname: org.vim.VimRuntime
-  visiblename: Vim runtime
-  version: "8"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: "8.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.VimRuntime
-  binname: org.vim.VimRuntime
-  visiblename: Vim runtime
-  version: "8.1"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: "8.2"
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.VimRuntime
-  binname: org.vim.VimRuntime
-  visiblename: Vim runtime
-  version: "8.2"
-  origversion: null
-  status: outdated
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2673
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 7.4.1641
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2677
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2679
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2681
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2706
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2712
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2725
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2860
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.604
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2863
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2871
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2873
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2875
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2876
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2878
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2879
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2885
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2886
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2890
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2891
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2897
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2907
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2914
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2920
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2929
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2932
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2938
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2946
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2956
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2961
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.753
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2965
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2968
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2973
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2976
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2984
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2994
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.2999
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3013
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3017
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3020
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3027
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3033
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3036
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3043
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3046
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3049
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: org.vim.Vim
-  binname: org.vim.Vim
-  visiblename: Vim
-  version: 8.2.3060
   origversion: null
   status: legacy
   licenses:
@@ -9507,18 +9688,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.3081
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.771
   origversion: null
   status: legacy
   licenses:
@@ -9695,6 +9864,18 @@
     - Text
   vulnerable: true
 - repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.560
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
@@ -9771,18 +9952,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.3206
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.824
   origversion: null
   status: legacy
   licenses:
@@ -9959,6 +10128,18 @@
     - Text
   vulnerable: true
 - repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.711
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
@@ -10035,18 +10216,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.3354
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.921
   origversion: null
   status: legacy
   licenses:
@@ -10223,6 +10392,18 @@
     - Text
   vulnerable: true
 - repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.827
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
@@ -10299,18 +10480,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.3412
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.970
   origversion: null
   status: legacy
   licenses:
@@ -10487,6 +10656,18 @@
     - Text
   vulnerable: true
 - repo: npackd_stable
+  srcname: vim-huge
+  binname: vim-huge
+  visiblename: Vim huge
+  version: 7.4.1641
+  origversion: null
+  status: legacy
+  licenses:
+    - GPLv2
+  categories:
+    - Text
+  vulnerable: true
+- repo: npackd_stable
   srcname: org.vim.Vim
   binname: org.vim.Vim
   visiblename: Vim
@@ -10563,18 +10744,6 @@
   binname: org.vim.Vim
   visiblename: Vim
   version: 8.2.3486
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 8.0.1030
   origversion: null
   status: legacy
   licenses:
@@ -10766,7 +10935,7 @@
   srcname: vim-huge
   binname: vim-huge
   visiblename: Vim huge
-  version: 7.4.179
+  version: 8.0.970
   origversion: null
   status: legacy
   licenses:
@@ -10778,7 +10947,7 @@
   srcname: vim-huge
   binname: vim-huge
   visiblename: Vim huge
-  version: 7.4.256
+  version: 8.0.1030
   origversion: null
   status: legacy
   licenses:
@@ -10790,55 +10959,7 @@
   srcname: vim-huge
   binname: vim-huge
   visiblename: Vim huge
-  version: 7.4.373
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 7.4.423
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 7.4.560
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 7.4.711
-  origversion: null
-  status: legacy
-  licenses:
-    - GPLv2
-  categories:
-    - Text
-  vulnerable: true
-- repo: npackd_stable
-  srcname: vim-huge
-  binname: vim-huge
-  visiblename: Vim huge
-  version: 7.4.827
+  version: 8.0.1118
   origversion: null
   status: legacy
   licenses:
@@ -25438,6 +25559,18 @@
   categories:
     - Text
   vulnerable: true
+- repo: openindiana
+  subrepo: hipster
+  srcname: vim
+  binname: editor/vim
+  visiblename: vim
+  version: 9.2.0450
+  origversion: null
+  status: legacy
+  summary: Vi IMproved
+  categories:
+    - Development/Editors
+  vulnerable: true
 - repo: openeuler_20_03_lts_sp3
   srcname: vim
   visiblename: vim
@@ -25562,19 +25695,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: openwrt_23_05_x86_64
-  subrepo: packages
-  srcname: feeds/packages/utils/vim
-  binname: xxd
-  visiblename: xxd
-  version: "9.0"
-  origversion: 9.0-1
-  status: outdated
-  maintainers:
-    - markoratkaj@gmail.com
-  categories:
-    - utils
-  vulnerable: true
 - repo: openeuler_25_03
   srcname: vim
   binnames:
@@ -25643,17 +25763,15 @@
   categories:
     - Development/Editors
   vulnerable: true
-- repo: openindiana
-  subrepo: hipster
-  srcname: vim
-  binname: editor/vim
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: vim
   visiblename: vim
-  version: 9.2.0450
+  version: 9.1.2072
   origversion: null
-  status: legacy
-  summary: Vi IMproved
-  categories:
-    - Development/Editors
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: openindiana
   subrepo: hipster
@@ -25972,16 +26090,6 @@
   categories:
     - editors
   vulnerable: true
-- repo: os4depot
-  binname: utility/text/edit/vim.lha
-  visiblename: vim.lha
-  version: 7.0r3
-  origversion: null
-  status: outdated
-  summary: A text editor for AmiCygnix
-  categories:
-    - utility/text/edit
-  vulnerable: true
 - repo: openkylin_2_0_bedrock
   subrepo: nile.bedrock-proposed/main
   srcname: vim
@@ -26031,16 +26139,6 @@
     - jamessan@debian.org
   categories:
     - editors
-  vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: vim
-  visiblename: vim
-  version: 9.1.2072
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
   vulnerable: true
 - repo: openkylin_3_0
   subrepo: huanghe-proposed/main
@@ -26099,6 +26197,16 @@
     - Vim
   categories:
     - Productivity/Text/Editors
+  vulnerable: true
+- repo: slackware64_15_0
+  subrepo: patches
+  binname: vim-gvim
+  visiblename: vim-gvim
+  version: 9.1.2072
+  origversion: null
+  status: outdated
+  maintainers:
+    - volkerdi@slackware.com
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/sle
@@ -26360,30 +26468,28 @@
   categories:
     - utils
   vulnerable: true
-- repo: pardus_21
-  subrepo: updates/main
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-gui-common
-    - vim-runtime
-    - vim-doc
-    - vim-tiny
-    - vim
-    - vim-gtk
-    - vim-gtk3
-    - vim-nox
-    - vim-athena
-    - xxd
-  visiblename: vim
-  version: 8.2.2434
-  origversion: 2:8.2.2434-3+deb11u3
+- repo: openwrt_23_05_x86_64
+  subrepo: packages
+  srcname: feeds/packages/utils/vim
+  binname: xxd
+  visiblename: xxd
+  version: "9.0"
+  origversion: 9.0-1
   status: outdated
   maintainers:
-    - team+vim@tracker.debian.org
-    - jamessan@debian.org
+    - markoratkaj@gmail.com
   categories:
-    - editors
+    - utils
+  vulnerable: true
+- repo: os4depot
+  binname: utility/text/edit/vim.lha
+  visiblename: vim.lha
+  version: 7.0r3
+  origversion: null
+  status: outdated
+  summary: A text editor for AmiCygnix
+  categories:
+    - utility/text/edit
   vulnerable: true
 - repo: pardus_21
   subrepo: main
@@ -26403,6 +26509,31 @@
   visiblename: vim
   version: 8.2.2434
   origversion: 2:8.2.2434-3+deb11u1
+  status: outdated
+  maintainers:
+    - team+vim@tracker.debian.org
+    - jamessan@debian.org
+  categories:
+    - editors
+  vulnerable: true
+- repo: pardus_21
+  subrepo: updates/main
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-gui-common
+    - vim-runtime
+    - vim-doc
+    - vim-tiny
+    - vim
+    - vim-gtk
+    - vim-gtk3
+    - vim-nox
+    - vim-athena
+    - xxd
+  visiblename: vim
+  version: 8.2.2434
+  origversion: 2:8.2.2434-3+deb11u3
   status: outdated
   maintainers:
     - team+vim@tracker.debian.org
@@ -26459,16 +26590,6 @@
     - jamessan@debian.org
   categories:
     - editors
-  vulnerable: true
-- repo: pclinuxos
-  srcname: vim
-  visiblename: vim
-  version: 9.1.1398
-  origversion: 9.1.1398-2pclos2025
-  status: outdated
-  summary: VIsual editor iMproved
-  categories:
-    - Editors
   vulnerable: true
 - repo: pisi_main
   subrepo: main
@@ -26947,36 +27068,6 @@
   maintainers:
     - volkerdi@slackware.com
   vulnerable: true
-- repo: slackware64_15_0
-  subrepo: patches
-  binname: vim-gvim
-  visiblename: vim-gvim
-  version: 9.1.2072
-  origversion: null
-  status: outdated
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: vim
-  visiblename: vim
-  version: 8.2.4256
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
-- repo: slackwarearm_15_0
-  subrepo: slackware
-  binname: vim-gvim
-  visiblename: vim-gvim
-  version: 8.2.4256
-  origversion: null
-  status: legacy
-  maintainers:
-    - volkerdi@slackware.com
-  vulnerable: true
 - repo: slitaz_i486
   srcname: gvim
   binname: gvim
@@ -27157,36 +27248,6 @@
     - editors
   vulnerable: true
 - repo: ubuntu_16_04
-  subrepo: xenial/main
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-gui-common
-    - vim-runtime
-    - vim-doc
-    - vim-tiny
-    - vim
-    - vim-gtk
-    - vim-gtk3
-    - vim-nox
-    - vim-athena
-    - vim-gnome
-    - vim-gtk-py2
-    - vim-gtk3-py2
-    - vim-nox-py2
-    - vim-athena-py2
-    - vim-gnome-py2
-  visiblename: vim
-  version: 7.4.1689
-  origversion: 2:7.4.1689-3ubuntu1
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jamessan@debian.org
-  categories:
-    - editors
-  vulnerable: true
-- repo: ubuntu_16_04
   subrepo: xenial-updates/main
   srcname: vim
   binnames:
@@ -27209,6 +27270,36 @@
   visiblename: vim
   version: 7.4.1689
   origversion: 2:7.4.1689-3ubuntu1.5
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jamessan@debian.org
+  categories:
+    - editors
+  vulnerable: true
+- repo: ubuntu_16_04
+  subrepo: xenial/main
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-gui-common
+    - vim-runtime
+    - vim-doc
+    - vim-tiny
+    - vim
+    - vim-gtk
+    - vim-gtk3
+    - vim-nox
+    - vim-athena
+    - vim-gnome
+    - vim-gtk-py2
+    - vim-gtk3-py2
+    - vim-nox-py2
+    - vim-athena-py2
+    - vim-gnome-py2
+  visiblename: vim
+  version: 7.4.1689
+  origversion: 2:7.4.1689-3ubuntu1
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -27319,31 +27410,6 @@
     - editors
   vulnerable: true
 - repo: ubuntu_22_04
-  subrepo: jammy-updates/main
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-gui-common
-    - vim-runtime
-    - vim-doc
-    - vim-tiny
-    - vim
-    - vim-gtk
-    - vim-gtk3
-    - vim-nox
-    - vim-athena
-    - xxd
-  visiblename: vim
-  version: 8.2.3995
-  origversion: 2:8.2.3995-1ubuntu2.36
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jamessan@debian.org
-  categories:
-    - editors
-  vulnerable: true
-- repo: ubuntu_22_04
   subrepo: jammy/main
   srcname: vim
   binnames:
@@ -27361,6 +27427,31 @@
   visiblename: vim
   version: 8.2.3995
   origversion: 2:8.2.3995-1ubuntu2
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jamessan@debian.org
+  categories:
+    - editors
+  vulnerable: true
+- repo: ubuntu_22_04
+  subrepo: jammy-updates/main
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-gui-common
+    - vim-runtime
+    - vim-doc
+    - vim-tiny
+    - vim
+    - vim-gtk
+    - vim-gtk3
+    - vim-nox
+    - vim-athena
+    - xxd
+  visiblename: vim
+  version: 8.2.3995
+  origversion: 2:8.2.3995-1ubuntu2.36
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -27419,31 +27510,6 @@
     - editors
   vulnerable: true
 - repo: ubuntu_25_04
-  subrepo: plucky/main
-  srcname: vim
-  binnames:
-    - vim-common
-    - vim-gui-common
-    - vim-runtime
-    - vim-doc
-    - vim-tiny
-    - vim
-    - vim-gtk3
-    - vim-nox
-    - vim-motif
-    - vim-athena
-    - xxd
-  visiblename: vim
-  version: 9.1.0967
-  origversion: 2:9.1.0967-1ubuntu4
-  status: outdated
-  maintainers:
-    - ubuntu-devel-discuss@lists.ubuntu.com
-    - jamessan@debian.org
-  categories:
-    - editors
-  vulnerable: true
-- repo: ubuntu_25_04
   subrepo: plucky-updates/main
   srcname: vim
   binnames:
@@ -27468,8 +27534,8 @@
   categories:
     - editors
   vulnerable: true
-- repo: ubuntu_25_10
-  subrepo: questing-updates/main
+- repo: ubuntu_25_04
+  subrepo: plucky/main
   srcname: vim
   binnames:
     - vim-common
@@ -27485,7 +27551,7 @@
     - xxd
   visiblename: vim
   version: 9.1.0967
-  origversion: 2:9.1.0967-1ubuntu6.8
+  origversion: 2:9.1.0967-1ubuntu4
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
@@ -27511,6 +27577,31 @@
   visiblename: vim
   version: 9.1.0967
   origversion: 2:9.1.0967-1ubuntu6
+  status: outdated
+  maintainers:
+    - ubuntu-devel-discuss@lists.ubuntu.com
+    - jamessan@debian.org
+  categories:
+    - editors
+  vulnerable: true
+- repo: ubuntu_25_10
+  subrepo: questing-updates/main
+  srcname: vim
+  binnames:
+    - vim-common
+    - vim-gui-common
+    - vim-runtime
+    - vim-doc
+    - vim-tiny
+    - vim
+    - vim-gtk3
+    - vim-nox
+    - vim-motif
+    - vim-athena
+    - xxd
+  visiblename: vim
+  version: 9.1.0967
+  origversion: 2:9.1.0967-1ubuntu6.8
   status: outdated
   maintainers:
     - ubuntu-devel-discuss@lists.ubuntu.com
