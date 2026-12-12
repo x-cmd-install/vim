@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,361 · **Forks**: 6,250 · **Open issues**: 10,023 · **Contributors**: 841
+- **Stars**: 41,365 · **Forks**: 6,250 · **Open issues**: 10,023 · **Contributors**: 841
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 158 · **Closed issues**: 8408 · **Open issues**: 1615 · **Commits**: 25050
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 161 · **Closed issues**: 8409 · **Open issues**: 1614 · **Commits**: 25050
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 0 | 105 | 50 | 52 | 207 |
-| last60d | 2026-10-12 | 0 | 0 | 110 | 155 | 62 | 383 |
-| 90d | 2026-09-12 | 0 | 0 | 115 | 182 | 76 | 510 |
-| last180d | 2026-06-14 | 0 | 0 | 126 | 337 | 98 | 1309 |
-| 360d | 2025-12-16 | 0 | 0 | 136 | 644 | 188 | 2650 |
-| last720d | 2024-12-21 | 0 | 2 | 150 | 1280 | 334 | 4415 |
-
-## Distribution status
-
-Reported by **2180** distros on [repology.org](https://repology.org/project/vim). **4** are ✅ on the latest upstream release, **429** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `9.2.0858` | 🪦 legacy |
-| Debian 14 | `9.2.0858` | ⚠️ outdated |
-| Debian 13 | `9.1.1230` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `9.1.2141` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `9.1.0016` | ⚠️ outdated |
-| Arch | `9.2.1453` | ⚠️ outdated |
-| Homebrew | `9.2.1514` | ✅ latest |
-| Fedora rawhide | `9.2.1302` | ⚠️ outdated |
-| Nix unstable | `9.2.1252` | ⚠️ outdated |
-| Void | `9.2.1031` | ⚠️ outdated |
-| Alpine edge | `9.2.1352` | ⚠️ outdated |
-| openSUSE Tumbleweed | `9.2.1439` | ⚠️ outdated |
+| 30d | 2026-11-12 | 0 | 0 | 107 | 47 | 51 | 207 |
+| last60d | 2026-10-13 | 0 | 0 | 113 | 153 | 61 | 383 |
+| 90d | 2026-09-13 | 0 | 0 | 118 | 183 | 75 | 510 |
+| last180d | 2026-06-15 | 0 | 0 | 129 | 335 | 97 | 1309 |
+| 360d | 2025-12-17 | 0 | 0 | 139 | 644 | 187 | 2650 |
+| last720d | 2024-12-22 | 0 | 2 | 153 | 1280 | 333 | 4415 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T16:08:25Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:07:43Z._
