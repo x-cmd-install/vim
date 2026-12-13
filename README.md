@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,365 · **Forks**: 6,250 · **Open issues**: 10,023 · **Contributors**: 841
+- **Stars**: 41,365 · **Forks**: 6,250 · **Open issues**: 10,028 · **Contributors**: 841
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 161 · **Closed issues**: 8409 · **Open issues**: 1614 · **Commits**: 25050
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 165 · **Closed issues**: 8409 · **Open issues**: 1619 · **Commits**: 25050
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 0 | 107 | 47 | 51 | 207 |
-| last60d | 2026-10-13 | 0 | 0 | 113 | 153 | 61 | 383 |
-| 90d | 2026-09-13 | 0 | 0 | 118 | 183 | 75 | 510 |
-| last180d | 2026-06-15 | 0 | 0 | 129 | 335 | 97 | 1309 |
-| 360d | 2025-12-17 | 0 | 0 | 139 | 644 | 187 | 2650 |
-| last720d | 2024-12-22 | 0 | 2 | 153 | 1280 | 333 | 4415 |
+| 30d | 2026-11-13 | 0 | 0 | 110 | 39 | 56 | 169 |
+| last60d | 2026-10-14 | 0 | 0 | 117 | 153 | 66 | 355 |
+| 90d | 2026-09-14 | 0 | 0 | 122 | 183 | 80 | 468 |
+| last180d | 2026-06-16 | 0 | 0 | 133 | 335 | 102 | 1225 |
+| 360d | 2025-12-18 | 0 | 0 | 143 | 643 | 191 | 2607 |
+| last720d | 2024-12-23 | 0 | 2 | 157 | 1277 | 338 | 4411 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T15:07:43Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T15:00:37Z._
