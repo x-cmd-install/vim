@@ -14,12 +14,12 @@ x install vim
 
 ## Code insight
 
-Total: **1,127,607** lines of code across **2952** files in the top 5 languages.
+Total: **1,127,774** lines of code across **2952** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| VimScript | 600,796 | 25,793 | 30,684 | 2604 |
-| C | 447,098 | 79,048 | 49,332 | 219 |
+| VimScript | 600,898 | 25,803 | 30,689 | 2604 |
+| C | 447,163 | 79,066 | 49,337 | 219 |
 | CHeader | 33,733 | 5,970 | 4,265 | 78 |
 | Makefile | 10,191 | 2,651 | 1,807 | 44 |
 | Cpp | 6,221 | 1,176 | 1,199 | 7 |
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,386 · **Forks**: 6,254 · **Open issues**: 10,039 · **Contributors**: 842
+- **Stars**: 41,398 · **Forks**: 6,257 · **Open issues**: 10,045 · **Contributors**: 843
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 161 · **Closed issues**: 8416 · **Open issues**: 1623 · **Commits**: 25071
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 163 · **Closed issues**: 8420 · **Open issues**: 1625 · **Commits**: 25075
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 112 | 37 | 61 | 187 |
-| last60d | 2026-10-16 | 0 | 0 | 120 | 136 | 70 | 373 |
-| 90d | 2026-09-16 | 0 | 0 | 123 | 184 | 85 | 486 |
-| last180d | 2026-06-18 | 0 | 0 | 135 | 336 | 106 | 1243 |
-| 360d | 2025-12-20 | 0 | 0 | 143 | 642 | 196 | 2625 |
-| last720d | 2024-12-25 | 0 | 2 | 154 | 1278 | 341 | 4426 |
+| 30d | 2026-11-16 | 0 | 0 | 114 | 38 | 62 | 191 |
+| last60d | 2026-10-17 | 0 | 0 | 122 | 134 | 72 | 377 |
+| 90d | 2026-09-17 | 0 | 0 | 125 | 187 | 86 | 490 |
+| last180d | 2026-06-19 | 0 | 0 | 137 | 339 | 108 | 1247 |
+| 360d | 2025-12-21 | 0 | 0 | 145 | 643 | 198 | 2629 |
+| last720d | 2024-12-26 | 0 | 2 | 155 | 1282 | 343 | 4422 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:56:07Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:56:13Z._
