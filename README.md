@@ -14,13 +14,13 @@ x install vim
 
 ## Code insight
 
-Total: **1,129,485** lines of code across **2952** files in the top 5 languages.
+Total: **1,129,871** lines of code across **2952** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| VimScript | 601,616 | 25,852 | 30,880 | 2604 |
-| C | 448,116 | 79,267 | 49,410 | 219 |
-| CHeader | 33,730 | 5,974 | 4,265 | 78 |
+| VimScript | 601,799 | 25,861 | 30,892 | 2604 |
+| C | 448,312 | 79,300 | 49,434 | 219 |
+| CHeader | 33,732 | 5,973 | 4,265 | 78 |
 | Makefile | 10,193 | 2,651 | 1,807 | 44 |
 | Cpp | 6,244 | 1,176 | 1,200 | 7 |
 
@@ -42,41 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 41,504 · **Forks**: 6,271 · **Open issues**: 10,071 · **Contributors**: 854
+- **Stars**: 41,548 · **Forks**: 6,270 · **Open issues**: 10,071 · **Contributors**: 855
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 196 · **Closed issues**: 8440 · **Open issues**: 1631 · **Commits**: 25139
+- **Releases**: 0 · **Merged PRs**: 440 · **Open PRs**: 196 · **Closed issues**: 8445 · **Open issues**: 1626 · **Commits**: 25145
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 145 | 34 | 67 | 198 |
-| last60d | 2026-10-25 | 0 | 0 | 153 | 144 | 76 | 409 |
-| 90d | 2026-09-25 | 0 | 0 | 158 | 202 | 91 | 528 |
-| last180d | 2026-06-27 | 0 | 0 | 170 | 346 | 115 | 1244 |
-| 360d | 2025-12-29 | 0 | 0 | 178 | 656 | 202 | 2657 |
-| last720d | 2025-01-03 | 0 | 2 | 188 | 1284 | 345 | 4442 |
-
-## Distribution status
-
-Reported by **2193** distros on [repology.org](https://repology.org/project/vim). **8** are ✅ on the latest upstream release, **427** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `9.2.1479` | ⚠️ outdated |
-| Debian 14 | `9.2.0858` | ⚠️ outdated |
-| Debian 13 | `9.1.1230` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `9.1.2141` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `9.1.0016` | ⚠️ outdated |
-| Arch | `9.2.1571` | ⚠️ outdated |
-| Homebrew | `9.2.1584` | ✅ latest |
-| Fedora rawhide | `9.2.1514` | ⚠️ outdated |
-| Nix unstable | `9.2.1252` | ⚠️ outdated |
-| Void | `9.2.1031` | ⚠️ outdated |
-| Alpine edge | `9.2.1547` | ⚠️ outdated |
-| openSUSE Tumbleweed | `9.2.1439` | ⚠️ outdated |
+| 30d | 2026-11-25 | 0 | 0 | 145 | 36 | 63 | 204 |
+| last60d | 2026-10-26 | 0 | 0 | 153 | 145 | 71 | 415 |
+| 90d | 2026-09-26 | 0 | 0 | 158 | 206 | 86 | 534 |
+| last180d | 2026-06-28 | 0 | 0 | 170 | 350 | 110 | 1250 |
+| 360d | 2025-12-30 | 0 | 0 | 178 | 659 | 197 | 2663 |
+| last720d | 2025-01-04 | 0 | 2 | 188 | 1289 | 340 | 4439 |
 
 ## Improve this data
 
@@ -87,4 +68,4 @@ Install metadata for vim lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:52:56Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T07:05:42Z._
